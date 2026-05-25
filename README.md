@@ -6,8 +6,8 @@ El sitio web SSIMEX es un sitio estatico de una empresa enfocada a la fabricacio
 
 El proyecto fue organizado de la siguiente manera para tener una mejor distribución y administracion de recursos utilizados en la pagina:
 
-SSIMEXSA
-|
+SSIMEXSA<br>
+|<br>
 |¬index.html<br>
 |¬Nosotros-SSIMEX.html<br>
 |¬Producto-SSIMEX.html<br>
