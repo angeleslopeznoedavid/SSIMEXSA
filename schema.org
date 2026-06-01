@@ -1,0 +1,8 @@
+{
+ "@context":"https://schema.org",
+ "@type":"Organization",
+ "name":"SSIMEX",
+ "url":"https://ssimexsa.com",
+ "logo":"https://ssimexsa.com/assets/img/logo.jpg",
+ "description":"Venta de herramientas de corte para la industria automotriz, aeronáutica y manufacturera."
+}
