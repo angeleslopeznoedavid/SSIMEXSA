@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="https://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <url>
+    <loc>https://ssimexsa.com/</loc>
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://ssimexsa.com/Nosotros-SSIMEX.html</loc>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://ssimexsa.com/Productos-SSIMEX.html</loc>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://ssimexsa.com/Contacto-SSIMEX.html</loc>
+    <priority>0.7</priority>
+  </url>
+
+</urlset>
