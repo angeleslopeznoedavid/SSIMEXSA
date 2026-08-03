@@ -129,6 +129,7 @@ body, .gva-locations-map .gm-style-iw div .marker .info, #comments ol.comment-li
 
 <!-- ====== SCRIPTS ====== -->
 <!-- carousel swiper --> <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="assets/js/swiper.min.js"></script>
 <script type="text/javascript" src="assets/js/jquery.min.js" id="jquery-core-js"></script>
 <script type="text/javascript" src="assets/js/jquery-migrate.min.js" id="jquery-migrate-js"></script>
 <script type="text/javascript" src="assets/js/v4-shims.min.js" id="font-awesome-4-shim-js"></script>
@@ -225,20 +226,42 @@ body, .gva-locations-map .gm-style-iw div .marker .info, #comments ol.comment-li
     <div class="left col-md-3 col-sm-3 col-xs-3">
 	<div class="clearfix">
     <div class="canvas-menu gva-offcanvas">
-    	<a class="dropdown-toggle" data-canvas=".mobile" href="#"><i class="fas fa-bars"></i></a>
+    	<a class="dropdown-toggle" data-canvas=".mobile" href="#">
+			<i class="bi bi-list"></i>
+		</a>
    	</div>
    	<div class="gva-offcanvas-content mobile">
-    <div class="close-canvas"><a><i class="far fa-times-circle"></i></a></div>
+    <div class="close-canvas">
+		<a>
+			<i class="bi bi-x-square-fill"></i>
+		</a>
+	</div>
     <div class="wp-sidebar sidebar ps-container" data-ps-id="d0186559-842c-f914-14a4-c73ef22c8199">
-    <div id="gva-mobile-menu" class="navbar-collapse"><ul id="menu-principal" class="gva-nav-menu gva-mobile-menu"><li id="menu-item-10894" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home current-menu-item page_item page-item-4004 current_page_item menu-item-10894"><a href="index.html">Inicio</a></li>
-		<li id="menu-item-10895" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10895"><a href="Nosotros-SSIMEX.html">Nosotros</a></li>
-		<li id="menu-item-11062" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-11062"><a href="Productos-SSIMEX.html">Productos</a></li>
-		<li id="menu-item-10896" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10896"><a href="Contacto-SSIMEX.html">Contacto</a></li>
+    <div id="gva-mobile-menu" class="navbar-collapse">
+		<ul id="menu-principal" class="gva-nav-menu gva-mobile-menu">
+		<li id="menu-item-10894" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home current-menu-item page_item page-item-4004 current_page_item menu-item-10894">
+			<a href="index.html">Inicio</a>
+		</li>
+		<li id="menu-item-10895" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10895">
+			<a href="Nosotros-SSIMEX.html">Nosotros</a>
+		</li>
+		<li id="menu-item-11062" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-11062">
+			<a href="Productos-SSIMEX.html">Productos</a>
+		</li>
+		<li id="menu-item-10896" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10896">
+			<a href="Contacto-SSIMEX.html">Contacto</a>
+		</li>
 		</ul>
 	</div>         
 	<div class="after-offcanvas">
     </div>    
-    <div class="ps-scrollbar-x-rail" style="left: 0px; bottom: 3px;"><div class="ps-scrollbar-x" style="left: 0px; width: 0px;"></div></div><div class="ps-scrollbar-y-rail" style="top: 0px; right: 3px;"><div class="ps-scrollbar-y" style="top: 0px; height: 0px;"></div></div></div>
+    <div class="ps-scrollbar-x-rail" style="left: 0px; bottom: 3px;">
+	<div class="ps-scrollbar-x" style="left: 0px; width: 0px;"></div>
+	</div>
+	<div class="ps-scrollbar-y-rail" style="top: 0px; right: 3px;">
+	<div class="ps-scrollbar-y" style="top: 0px; height: 0px;"></div>
+	</div>
+	</div>
    	</div>
 	</div>
     </div>
@@ -1199,13 +1222,48 @@ window.RS_MODULES.checkMinimal();
 </script>
 <!-- ====== HERO SLIDER ====== --> 
  <script src="assets/js/hero-slider.js"></script>
+	</div>
 
-</div><div class="mobmenu-overlay"></div><div class="mob-menu-header-holder mobmenu" data-menu-display="mob-menu-slideout" data-open-icon="down-open" data-close-icon="up-open"><div class="mobmenul-container"><a href="#" class="mobmenu-left-bt mobmenu-trigger-action" data-panel-target="mobmenu-left-panel" aria-label="Left Menu Button"><i class="mob-icon-menu mob-menu-icon"></i><i class="mob-icon-cancel-1 mob-cancel-button"></i></a></div><div class="mob-menu-logo-holder"><a href="https://ssimexsa.com/" class="headertext"><img class="mob-standard-logo" src="assets/img/logo.jpg" alt="SSIMEX"></a></div><div class="mobmenur-container"></div></div><div class="mobmenu-left-alignment mobmenu-panel mobmenu-left-panel  ">
-		<a href="#" class="mobmenu-left-bt" aria-label="Left Menu Button"><i class="mob-icon-cancel-1 mob-cancel-button"></i></a>
-
+<!-- ====== MOBMENU ====== -->
+	<div class="mobmenu-overlay"></div>
+<div class="mob-menu-header-holder mobmenu" data-menu-display="mob-menu-slideout" data-open-icon="down-open" data-close-icon="up-open">
+	<div class="mobmenul-container">
+		<a href="#" class="mobmenu-left-bt mobmenu-trigger-action" data-panel-target="mobmenu-left-panel" aria-label="Left Menu Button">
+			<i class="bi bi-list mob-menu-icon"></i>
+			<i class="bi bi-x-circle mob-cancel-button"></i>
+		</a>
+	</div>
+	<div class="mob-menu-logo-holder">
+		<a href="https://ssimexsa.com/" class="headertext">
+			<img class="mob-standard-logo" src="assets/img/logo_002.jpg" alt="SSIMEX">
+		</a>
+	</div>
+	<div class="mobmenur-container"></div>
+</div>
+<div class="mobmenu-left-alignment mobmenu-panel mobmenu-left-panel  ">
+		<a href="#" class="mobmenu-left-bt" aria-label="Left Menu Button">
+			<i class="bi bi-x-circle mob-cancel-button"></i>
+		</a>
 		<div class="mobmenu-content">
-		<div class="menu-principal-container"><ul id="mobmenuleft" class="wp-moasbile-menu" role="menubar" aria-label="Main navigation for mobile devices"><li role="none" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home current-menu-item page_item page-item-4004 current_page_item menu-item-10894"><a href="https://ssimexsa.com/" role="menuitem" class="">Inicio</a></li><li role="none" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10895"><a href="https://ssimexsa.com/Nosotros-SSIMEX.html" role="menuitem" class="">Nosotros</a></li><li role="none" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-11062">
-		<a href="https://ssimexsa.com/Productos-SSIMEX.html role="menuitem" class="">Productos</a></li><li role="none" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10896"><a href="https://ssimexsa.com/Contacto-SSIMEX.html" role="menuitem" class="">Contacto</a></li></ul></div>
-		</div><div class="mob-menu-left-bg-holder"></div></div><script src="assets/js/swiper.min.js"></script>
+		<div class="menu-principal-container">
+			<ul id="mobmenuleft" class="wp-mobile-menu" role="menubar" aria-label="Main navigation for mobile devices">
+				<li role="none" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-10894">
+					<a href="https://ssimexsa.com/" role="menuitem" class="">Inicio</a>
+				</li>
+				<li role="none" class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-612 current_page_item menu-item-10895">
+					<a href="Nosotros-SSIMEX.html" role="menuitem" class="">Nosotros</a>
+				</li>
+				<li role="none" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-11062">
+					<a href="Productos-SSIMEX.html" role="menuitem" class="">Productos</a>
+				</li>
+				<li role="none" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10896">
+					<a href="Contacto-SSIMEX.html" role="menuitem" class="">Contacto</a>
+				</li>
+			</ul>
+		</div>
+		</div>
+		<div class="mob-menu-left-bg-holder"></div>
+	</div>
+
 </body>
 </html>
