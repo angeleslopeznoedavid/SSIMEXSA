@@ -1,15 +1,9 @@
 Formulario SSIMEX
 
 Este formulario unicamente sera visible para personas con el acceso otorgado por 
-David Angeles o cualquier personal autorizado en SSIMEX.
-
-El manejo del formulario es mediante un APP Script el cual se encuentra en 
-el siguiente link:
-
-https://script.google.com/d/1L4uHwfw0-HS9ONRabQqX5lIR2qMBlzvCDDcVe9Rzue5C-r2M-wMm7s8W/edit?usp=sharing
+David Angeles o personal autorizado en SSIMEX SA de CV.
 
 Para el acceso a la carpeta de recursos y responses del formulario 
 es el siguiente link:
 
-https://drive.google.com/drive/folders/1S0ul9umMqqidjWGrUJR3OJiLkQi1pR78?usp=sharing
-
+https://drive.google.com/drive/folders/1Do3V8OO8fsQLw8VCPHhrctkCH1NZwuNU?usp=sharing
